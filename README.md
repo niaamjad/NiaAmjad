@@ -31,14 +31,6 @@ I specialize in cleaning, analyzing, and visualizing complex datasets to uncover
 
 ---
 
-### 📌 Featured Projects
-
-> *Replace the links below with your top 2–3 repositories:*
-
-* **[Project Name 1](https://github.com/your-username/repo-1)** — Brief one-line summary of the business problem, tools used (e.g., SQL, Python), and key insight found.
-* **[Project Name 2](https://github.com/your-username/repo-2)** — Brief one-line summary highlighting dashboarding or statistical analysis results (e.g., Power BI, Pandas).
-
----
 
 ### 📫 Connect With Me
 
